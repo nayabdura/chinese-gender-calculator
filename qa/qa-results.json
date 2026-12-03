@@ -1,0 +1,147 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Chinese Gender Calculator \u2014 Traditional Lunar Predictor & Chart",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com",
+      "h1_count": 1,
+      "h1_text": "Chinese Gender Calculator",
+      "jsonld_count": 2
+    },
+    {
+      "route": "/chinese-gender-chart",
+      "status": 200,
+      "title": "Chinese Gender Prediction Chart (18\u201345 Full Table) | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/chinese-gender-chart",
+      "h1_count": 1,
+      "h1_text": "Chinese Gender Prediction Chart (Ages 18\u201345)",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/how-it-works",
+      "status": 200,
+      "title": "How Does the Chinese Gender Calculator Work? | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/how-it-works",
+      "h1_count": 1,
+      "h1_text": "How Does the Chinese Gender Calculator Work?",
+      "jsonld_count": 2
+    },
+    {
+      "route": "/lunar-age-calculator",
+      "status": 200,
+      "title": "Chinese Lunar Age Calculator (Xu Sui) | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/lunar-age-calculator",
+      "h1_count": 1,
+      "h1_text": "Chinese Lunar Age Calculator (Xu Sui)",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/chinese-lunar-calendar",
+      "status": 200,
+      "title": "Chinese Lunar Calendar & Leap Months Explained | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/chinese-lunar-calendar",
+      "h1_count": 1,
+      "h1_text": "Chinese Lunar Calendar & Leap Months Explained",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/accuracy-and-limitations",
+      "status": 200,
+      "title": "Is the Chinese Gender Chart Accurate? Scientific Evidence & Limits | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/accuracy-and-limitations",
+      "h1_count": 1,
+      "h1_text": "Is the Chinese Gender Chart Accurate?",
+      "jsonld_count": 2
+    },
+    {
+      "route": "/faq",
+      "status": 200,
+      "title": "Chinese Gender Predictor FAQ | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/faq",
+      "h1_count": 1,
+      "h1_text": "Chinese Gender Calculator \u2014 Frequently Asked Questions",
+      "jsonld_count": 2
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "About LunarNest | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/about",
+      "h1_count": 1,
+      "h1_text": "About LunarNest",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "title": "Contact | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/contact",
+      "h1_count": 1,
+      "h1_text": "Contact",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/privacy-policy",
+      "status": 200,
+      "title": "Privacy Policy | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/privacy-policy",
+      "h1_count": 1,
+      "h1_text": "Privacy Policy",
+      "jsonld_count": 1
+    },
+    {
+      "route": "/terms-and-disclaimer",
+      "status": 200,
+      "title": "Terms & Medical Disclaimer | LunarNest",
+      "has_description": true,
+      "canonical": "https://lunarnest-calculator.example.com/terms-and-disclaimer",
+      "h1_count": 1,
+      "h1_text": "Terms & Medical Disclaimer",
+      "jsonld_count": 1
+    }
+  ],
+  "viewports": [
+    {
+      "viewport": "desktop (1440x900)",
+      "home_overflow": false,
+      "chart_overflow": false
+    },
+    {
+      "viewport": "tablet (768x1024)",
+      "home_overflow": false,
+      "chart_overflow": false
+    },
+    {
+      "viewport": "mobile (375x812)",
+      "home_overflow": false,
+      "chart_overflow": false
+    }
+  ],
+  "interactive": {
+    "initial_has_prediction": true,
+    "due_date_mode_updated": true,
+    "out_of_range_caught": true,
+    "reset_cleared": true
+  },
+  "technical_seo": {
+    "robots_status": 200,
+    "sitemap_status": 200,
+    "not_found_status": 404
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "page_errors": [],
+  "failed_requests": []
+}
